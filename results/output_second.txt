@@ -1,0 +1,38 @@
+# sh second/run_second.sh build2 results/k4.g6 4: what the second set of programs prints (24 December 2026)
+
+132 l6.g6
+659 l7.g6
+3845 l8.g6
+10429 l9.g6
+14429 l10.g6
+10810 l11.g6
+4473 l12.g6
+993 l13.g6
+110 l14.g6
+2 l15.g6
+0 l16.g6
+45882 total
+the two lists are equal:    45882 graphs with 6 to 15 vertices
+
+N=22 h=7 d=14: 659 graphs H (364 singular or with k(H) < 4), 4827 roots, 26731 general nodes, 158337 nodes, found 0
+N=22 h=8 d=13: 3845 graphs H (197 singular or with k(H) < 4), 93025 roots, 92193 general nodes, 1303571 nodes, found 0
+N=22 h=9 d=12: 10429 graphs H (45 singular or with k(H) < 4), 740404 roots, 77965 general nodes, 3360408 nodes, found 0
+N=22 h=10 d=11: 14429 graphs H (7 singular or with k(H) < 4), 3096357 roots, 54414 general nodes, 6932609 nodes, found 0
+N=22 h=11 d=10: 10810 graphs H (0 singular or with k(H) < 4), 7452251 roots, 0 general nodes, 9730621 nodes, found 0
+N=22 h=12 d=9: 4473 graphs H (0 singular or with k(H) < 4), 9448893 roots, 0 general nodes, 9104311 nodes, found 0
+N=22 h=13 d=8: 993 graphs H (0 singular or with k(H) < 4), 5673189 roots, 0 general nodes, 3912373 nodes, found 0
+N=22 h=14 d=7: 110 graphs H (0 singular or with k(H) < 4), 1084259 roots, 0 general nodes, 901509 nodes, found 0
+N=22 h=15 d=6: 2 graphs H (0 singular or with k(H) < 4), 1299 roots, 0 general nodes, 5499 nodes, found 0
+N=22: 45750 graphs H, 0 solutions
+N=22: 0 classes
+N=21 h=7 d=13: 659 graphs H (364 singular or with k(H) < 4), 5741 roots, 49337 general nodes, 224096 nodes, found 0
+N=21 h=8 d=12: 3845 graphs H (197 singular or with k(H) < 4), 112494 roots, 135961 general nodes, 2191757 nodes, found 0
+N=21 h=9 d=11: 10429 graphs H (45 singular or with k(H) < 4), 902590 roots, 203026 general nodes, 5379281 nodes, found 0
+N=21 h=10 d=10: 14429 graphs H (7 singular or with k(H) < 4), 4204548 roots, 233853 general nodes, 11024351 nodes, found 0
+N=21 h=11 d=9: 10810 graphs H (0 singular or with k(H) < 4), 9626117 roots, 0 general nodes, 17442387 nodes, found 0
+N=21 h=12 d=8: 4473 graphs H (0 singular or with k(H) < 4), 12119481 roots, 0 general nodes, 15509995 nodes, found 1
+N=21 h=13 d=7: 993 graphs H (0 singular or with k(H) < 4), 6388959 roots, 0 general nodes, 10522981 nodes, found 32
+N=21 h=14 d=6: 110 graphs H (0 singular or with k(H) < 4), 1108656 roots, 0 general nodes, 4066303 nodes, found 64
+N=21 h=15 d=5: 2 graphs H (0 singular or with k(H) < 4), 1300 roots, 0 general nodes, 15504 nodes, found 46
+N=21: 45750 graphs H, 143 solutions
+N=21: 28 classes

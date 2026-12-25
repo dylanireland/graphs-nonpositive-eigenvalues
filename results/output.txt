@@ -1,0 +1,102 @@
+# sh programs/run_all.sh build 4: what the programs print (24 December 2026)
+
+## lists.cpp with 4
+order  1:      1 graphs,     1 singular,      0 nonsingular with 4 negative eigenvalues; by k: 1:1
+          labeled graphs of order 2 counted twice: 2 and 2
+order  2:      2 graphs,     1 singular,      0 nonsingular with 4 negative eigenvalues; by k: 1:1 2:1
+          labeled graphs of order 3 counted twice: 8 and 8
+order  3:      4 graphs,     3 singular,      0 nonsingular with 4 negative eigenvalues; by k: 2:3 3:1
+          labeled graphs of order 4 counted twice: 64 and 64
+order  4:     11 graphs,     7 singular,      0 nonsingular with 4 negative eigenvalues; by k: 2:3 3:7 4:1
+          labeled graphs of order 5 counted twice: 1023 and 1023
+order  5:     33 graphs,    24 singular,      1 nonsingular with 4 negative eigenvalues; by k: 2:1 3:19 4:13
+          labeled graphs of order 6 counted twice: 31954 and 31954
+order  6:    132 graphs,    76 singular,     17 nonsingular with 4 negative eigenvalues; by k: 3:41 4:91
+          labeled graphs of order 7 counted twice: 1737441 and 1737441
+order  7:    659 graphs,   339 singular,    295 nonsingular with 4 negative eigenvalues; by k: 3:25 4:634
+          labeled graphs of order 8 counted twice: 116645193 and 116645193
+order  8:   3845 graphs,   190 singular,   3648 nonsingular with 4 negative eigenvalues; by k: 3:7 4:3838
+          labeled graphs of order 9 counted twice: 3270428784 and 3270428784
+order  9:  10429 graphs,    43 singular,  10384 nonsingular with 4 negative eigenvalues; by k: 3:2 4:10427
+          labeled graphs of order 10 counted twice: 47186748504 and 47186748504
+order 10:  14429 graphs,     7 singular,  14422 nonsingular with 4 negative eigenvalues; by k: 4:14429
+          labeled graphs of order 11 counted twice: 391029282000 and 391029282000
+order 11:  10810 graphs,     0 singular,  10810 nonsingular with 4 negative eigenvalues; by k: 4:10810
+          labeled graphs of order 12 counted twice: 1909350273600 and 1909350273600
+order 12:   4473 graphs,     0 singular,   4473 nonsingular with 4 negative eigenvalues; by k: 4:4473
+          labeled graphs of order 13 counted twice: 5124179491200 and 5124179491200
+order 13:    993 graphs,     0 singular,    993 nonsingular with 4 negative eigenvalues; by k: 4:993
+          labeled graphs of order 14 counted twice: 5756361811200 and 5756361811200
+order 14:    110 graphs,     0 singular,    110 nonsingular with 4 negative eigenvalues; by k: 4:110
+          labeled graphs of order 15 counted twice: 29059430400 and 29059430400
+order 15:      2 graphs,     0 singular,      2 nonsingular with 4 negative eigenvalues; by k: 4:2
+          labeled graphs of order 16 counted twice: 0 and 0
+no graph of the next order. All lists are complete.
+
+## test: search.cpp with 4 instead of 5 against the list
+list: 132 graphs of order 6, missing 0, not in the list 0  EQUAL
+list: 659 graphs of order 7, missing 0, not in the list 0  EQUAL
+list: 3845 graphs of order 8, missing 0, not in the list 0  EQUAL
+list: 10429 graphs of order 9, missing 0, not in the list 0  EQUAL
+list: 14429 graphs of order 10, missing 0, not in the list 0  EQUAL
+list: 10810 graphs of order 11, missing 0, not in the list 0  EQUAL
+list: 4473 graphs of order 12, missing 0, not in the list 0  EQUAL
+list: 993 graphs of order 13, missing 0, not in the list 0  EQUAL
+list: 110 graphs of order 14, missing 0, not in the list 0  EQUAL
+list: 2 graphs of order 15, missing 0, not in the list 0  EQUAL
+list: 0 graphs of order 16, missing 0, not in the list 0  EQUAL
+
+## search.cpp with 22 vertices
+N=22 h=7 d=14: 659 graphs H (295 nonsingular with k = 4), 19244 roots, 3199 general nodes, 670941 nodes, found 0
+N=22 h=8 d=13: 3845 graphs H (3648 nonsingular with k = 4), 467141 roots, 18847 general nodes, 8781184 nodes, found 0
+N=22 h=9 d=12: 10429 graphs H (10384 nonsingular with k = 4), 2658349 roots, 22539 general nodes, 21941959 nodes, found 0
+N=22 h=10 d=11: 14429 graphs H (14422 nonsingular with k = 4), 7384071 roots, 7079 general nodes, 25463977 nodes, found 0
+N=22 h=11 d=10: 10810 graphs H (10810 nonsingular with k = 4), 11069440 roots, 0 general nodes, 21483634 nodes, found 0
+N=22 h=12 d=9: 4473 graphs H (4473 nonsingular with k = 4), 9160704 roots, 0 general nodes, 13646261 nodes, found 0
+N=22 h=13 d=8: 993 graphs H (993 nonsingular with k = 4), 4067328 roots, 0 general nodes, 5897010 nodes, found 0
+N=22 h=14 d=7: 110 graphs H (110 nonsingular with k = 4), 901120 roots, 0 general nodes, 1848344 nodes, found 0
+N=22 h=15 d=6: 2 graphs H (2 nonsingular with k = 4), 32768 roots, 0 general nodes, 169536 nodes, found 0
+N=22: 45750 graphs H, 0 solutions
+
+## search.cpp with 21 vertices
+N=21 h=7 d=13: 659 graphs H (295 nonsingular with k = 4), 19244 roots, 8168 general nodes, 1293522 nodes, found 0
+N=21 h=8 d=12: 3845 graphs H (3648 nonsingular with k = 4), 467141 roots, 28476 general nodes, 11256751 nodes, found 0
+N=21 h=9 d=11: 10429 graphs H (10384 nonsingular with k = 4), 2658349 roots, 26645 general nodes, 25341049 nodes, found 0
+N=21 h=10 d=10: 14429 graphs H (14422 nonsingular with k = 4), 7384071 roots, 7132 general nodes, 27938124 nodes, found 0
+N=21 h=11 d=9: 10810 graphs H (10810 nonsingular with k = 4), 11069440 roots, 0 general nodes, 24297060 nodes, found 0
+N=21 h=12 d=8: 4473 graphs H (4473 nonsingular with k = 4), 9160704 roots, 0 general nodes, 17992938 nodes, found 1
+N=21 h=13 d=7: 993 graphs H (993 nonsingular with k = 4), 4067328 roots, 0 general nodes, 12716372 nodes, found 47
+N=21 h=14 d=6: 110 graphs H (110 nonsingular with k = 4), 901120 roots, 0 general nodes, 6129590 nodes, found 84
+N=21 h=15 d=5: 2 graphs H (2 nonsingular with k = 4), 65536 roots, 0 general nodes, 626503 nodes, found 112
+N=21: 45750 graphs H, 244 solutions
+
+## classes.cpp: the graphs with 21 vertices
+T??XP`HSbGOwaUciSeFo?AV[QmxHmyMF|wFn  h=15  inertia (16,0,5)  aut 6  degrees 5^1 6^1 7^9 8^1 9^4 12^5  found 20 times, expected 20  extensions 0
+T??XP`HSbGO~mMuq\iFl?AUCQghHaYMC\wCN  h=15  inertia (16,0,5)  aut 120  degrees 5^1 8^15 9^5  found 1 times, expected 1  extensions 0
+T??XP`HSbGPJcihKWwBo?AU{QlxHlyMM}Fw^  h=15  inertia (16,0,5)  aut 24  degrees 5^1 6^4 8^10 9^1 12^5  found 5 times, expected 5  extensions 0
+T??XP`HSbGPJcihKWwFo?AU{QlxHlyMM}Fw^  h=14  inertia (16,0,5)  aut 120  degrees 6^5 8^10 10^1 12^5  found 1 times, expected 1  extensions 0
+T??XP`HSbGPJcihKWwFo@AU{QlxHlyMM}Fw^  h=14  inertia (16,0,5)  aut 12  degrees 6^5 8^9 9^1 11^1 12^5  found 10 times, expected 10  extensions 0
+T??XQQGKYdKccphQXqFo?AF{RdxJTyLe}F[^  h=14  inertia (16,0,5)  aut 4  degrees 6^4 7^1 8^9 9^1 10^1 12^5  found 13 times, expected 13  extensions 0
+T??Z@OoQIaPTcshEWkFo?Ai{RTxG|yJM}Fw^  h=14  inertia (16,0,5)  aut 8  degrees 6^5 7^2 8^8 10^1 12^5  found 13 times, expected 13  extensions 0
+T?CPHPDQb_OjaikKYWFWO@U{Ilx`lyeM|kFn  h=15  inertia (16,0,5)  aut 4  degrees 5^1 7^9 8^1 9^4 10^1 12^5  found 30 times, expected 30  extensions 0
+T?Ca?[qTBOONdaicXcFa??]{ULxSlyXM|pFn  h=15  inertia (16,0,5)  aut 120  degrees 5^1 7^10 9^5 12^5  found 1 times, expected 1  extensions 0
+T?Ca?kiRCltYrW{[?M?[BKclSczQPz_\b}?`  h=15  inertia (16,0,5)  aut 6  degrees 5^1 8^13 9^7  found 20 times, expected 20  extensions 0
+T?Ca?kiRF_ONbakcYcFQ??]{MLxclyhM|hFn  h=14  inertia (16,0,5)  aut 12  degrees 6^1 7^9 8^1 9^5 12^5  found 1 times, expected 1  extensions 0
+T?CaZ`L[chtEdpiq^_?@f?rLSDZOS{Y_}q_^  h=13  inertia (16,0,5)  aut 16  degrees 7^2 8^13 10^6  found 1 times, expected 1  extensions 0
+T?LRCecq?^mMlcug\g??^CkKdPYRC{[G~oG^  h=12  inertia (16,0,5)  aut 720  degrees 8^15 10^6  found 1 times, expected 1  extensions 0
+T?ee??@DhTHcDrItHjF`F{V?rcajQJRcM?^~  h=14  inertia (16,0,5)  aut 12  degrees 6^1 7^6 8^2 9^8 10^3 12^1  found 1 times, expected 1  extensions 0
+T@PK\_DAOK`SSRWRIUJDcdDUWhTGlLPTRo{?  h=13  inertia (16,0,5)  aut 4  degrees 7^8 8^13  found 16 times, expected 16  extensions 0
+T@Q??C\XTQYGFfXjTUedoJpDVGkua^FC[?~~  h=13  inertia (16,0,5)  aut 48  degrees 7^6 9^10 11^4 12^1  found 1 times, expected 1  extensions 0
+TG?Gc?FEXUEgQpTQSq\pEpfFWkfSIFgSC?~~  h=13  inertia (16,0,5)  aut 8  degrees 7^10 9^10 12^1  found 8 times, expected 8  extensions 0
+TJaGWgcP?pdIQWKciSbEO`B}HpsdkdEtBBl?  h=13  inertia (16,0,5)  aut 72  degrees 7^6 8^15  found 1 times, expected 1  extensions 0
+TO?hPcsOiIN?a^dfZTEy_?jCDShooYRA\UAN  h=15  inertia (16,0,5)  aut 4  degrees 5^1 7^2 8^13 9^5  found 30 times, expected 30  extensions 0
+TQU_WgWHHQEOPJQTIRBF?`J]HUscudFFBB{@  h=13  inertia (16,0,5)  aut 2  degrees 7^6 8^13 9^2  found 20 times, expected 20  extensions 0
+T_??GORFHJdVTPUaKYBX?dP]YItEedXFB~??  h=14  inertia (16,0,5)  aut 16  degrees 6^2 7^2 8^17  found 1 times, expected 1  extensions 0
+T_??WgcFHYerQXSiKYBw?aX]QitEedwFBz_@  h=14  inertia (16,0,5)  aut 6  degrees 6^2 8^17 9^2  found 8 times, expected 8  extensions 0
+T_??wgWLhugdQSWwOd[Qi^?MbeNZ?@cLe{F@  h=14  inertia (16,0,5)  aut 2  degrees 6^2 8^17 9^2  found 13 times, expected 13  extensions 0
+T_?G`?FEXTefQpTQKqBp?ap]TItKedpF??~~  h=15  inertia (16,0,5)  aut 48  degrees 5^2 7^6 9^12 12^1  found 5 times, expected 5  extensions 0
+T_?G`?FEXTefQpTQKqBp?ap]TItKedpFB~??  h=14  inertia (16,0,5)  aut 48  degrees 6^2 8^19  found 1 times, expected 1  extensions 0
+T_?G`?JDXL~?Pp`pJHJSa\GQXI\SdThD_?~~  h=14  inertia (16,0,5)  aut 12  degrees 6^2 7^6 8^4 9^8 12^1  found 4 times, expected 4  extensions 0
+Te?GggXE`YdtN?OTgTSAl_ipcoZU?tHbEj@c  h=14  inertia (16,0,5)  aut 8  degrees 6^2 7^2 8^17  found 6 times, expected 6  extensions 0
+Tk??GcSGhIBrJxN_GKk?vUiD\OTTPLY`RHx?  h=14  inertia (16,0,5)  aut 4  degrees 6^2 7^2 8^17  found 12 times, expected 12  extensions 0
+K=5 N=21: 244 solutions, 28 classes; by h: 12:1 13:6 14:13 15:8; classes found too often or not often enough: 0
