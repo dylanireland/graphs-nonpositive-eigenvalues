@@ -6,6 +6,8 @@ In 2013 Z. B. Charles, M. Farber, C. R. Johnson and L. Kennedy-Shaffer asked how
 a few eigenvalues that are zero or negative [1]. The paper in this repository, [paper.tex](paper.tex), answers the first case that
 was open, and proves with it a conjecture of C. Elphick and P. Wocjan [2]. The proof uses a computer search. All programs are here.
 
+The paper is on Hexagon: [hexagon:2612.07599](https://hexagonmath.org/2612.07599).
+
 ## The question
 
 Take some points and connect some pairs of them by lines. This is a graph. Write down a square table with a 1 for every connected
