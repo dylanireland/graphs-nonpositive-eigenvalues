@@ -25,7 +25,7 @@ NPO(6) is 22".
 
 | k | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| NPO(k) | 1 | 3 | 6 | 10 | 16 | 22 (new) | 29 to 50 (see below) |
+| NPO(k) | 1 | 3 | 6 | 10 | 16 | 22 (new) | 29 to 50, 29 by Lee [7] (see below) |
 
 ## The results
 
@@ -34,6 +34,8 @@ NPO(6) is 22".
   [results/order21.g6](results/order21.g6). Five of them were known from [1].
 - NPO(7) is at most 63. This is good enough to complete the proof of a conjecture from 2017 [2]: a graph with n points has at most
   n - floor(8(n-1)/(n+8)) positive eigenvalues. A companion paper [6] improves the bound for NPO(7) to 50 with another method.
+  After the first version of this paper S. Lee reported a computer proof of NPO(7) = 29 [7], presented there for further scrutiny. We have
+  not checked it.
 - The sixth largest eigenvalue of the Laplacian matrix of a graph with at least 22 points is at least as large as the 22nd largest
   number of neighbors of a point. The number 22 cannot be replaced by 21.
 
@@ -94,6 +96,10 @@ nauty by Brendan McKay and Adolfo Piperno, uses other rules in the search, and c
 - That NPO(k) grows faster than k^2 is due to Elphick, Kumar, Pragada and Spier [4].
 - The graphs with four negative eigenvalues were listed before by H. Yorke [5], with the same numbers.
 
+Later work, after the first version of this paper: S. Lee [7] (29 December 2026) also gave a computer proof of NPO(6) = 22, with a separate
+program and a different division into cases. Another search there finds 28 graphs with 21 points, according to Lee the same as ours. Lee also gives a
+graph with 37 points that shows that NPO(8) is at least 38.
+
 How the work was made is stated in the Acknowledgments of the paper.
 
 1. Z. B. Charles, M. Farber, C. R. Johnson and L. Kennedy-Shaffer, [Nonpositive eigenvalues of the adjacency matrix and lower bounds
@@ -107,7 +113,8 @@ How the work was made is stated in the Acknowledgments of the paper.
 5. H. Yorke, Reduced graphs with four negative eigenvalues have at most thirty vertices, manuscript, October 2026, in the repository
    [valyuAI/research](https://github.com/valyuAI/research).
 6. D. Ireland, Graphs with few negative eigenvalues, companion paper, December 2026, in the repository
-   positive-eigenvalues-inequality.
+   [positive-eigenvalues-inequality](https://github.com/dylanireland/positive-eigenvalues-inequality).
+7. S. Lee, [Nonpositive eigenvalues of graphs](https://github.com/TheNitromeFan/npo), notes and programs, 29 December 2026.
 
 The paper has the full list of references.
 

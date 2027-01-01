@@ -109,7 +109,8 @@ $29\le\NPO(7)\le63$, and Conjecture~\ref{conj:EW} is true.
 
 By \eqref{eq:known} the conjecture was known for $n\le27$. For larger $n$ it says that $\NPO(6)\le28$ and $\NPO(7)\le64$. The bound
 $63$ is not the best one that is known. The companion paper \cite{I} deduces $\NPO(7)\le50$ from Theorem~\ref{thm:main} and a new
-inequality for the positive eigenvalues of a graph. We keep the weaker bound here, because it has a short proof and is good enough for the
+inequality for the positive eigenvalues of a graph, and Lee \cite{Lee} has since reported $\NPO(7)=29$, see Section~\ref{sec:earlier}.
+We keep the weaker bound here, because it has a short proof and is good enough for the
 conjecture.
 
 \begin{theorem}\label{thm:laplace}
@@ -132,6 +133,11 @@ the values $f(t)$ are unknown for $t\ge5$, and that $21\le f(5)\le201$ follows f
 computer searches published on GitHub in October and November 2026, by Yorke \cite{Y} and by Kapoor \cite{Ka}, confirm that
 $A_4=11$ and name the next case as open. Yorke also reports that heuristic searches for graphs with five negative eigenvalues
 and without the eigenvalue $0$ ended at $21$ vertices.
+
+After the first version of this paper Lee \cite{Lee} (29 December 2026) also gave a computer proof of $\NPO(6)=22$, with a separate
+program and a different division into cases. Another search of Lee, made for the case of $29$ vertices, finds $28$ graphs with $21$
+vertices and five nonpositive eigenvalues, and according to Lee they are isomorphic to ours. Lee also reports a computer proof of $\NPO(7)=29$, which is
+presented there for further scrutiny. We have not checked these proofs.
 
 For large $k$ the number $\NPO(k)$ is much larger than $k(k+1)/2$. Elphick, Kumar, Pragada and Spier \cite{EKPS} found graphs
 without the eigenvalue $0$ in which the number of positive eigenvalues has the order of the power $7/3$ of the number of negative
@@ -521,11 +527,14 @@ positive and $5$ negative eigenvalues. (With $\theta=1$ this is a proof that $k(
 \section{Open questions}\label{sec:open}
 
 We know that $29\le\NPO(7)\le50$, where the upper bound is from \cite{I}, but we do not know a graph with $29$ vertices and six
-nonpositive eigenvalues. For the method of Section~\ref{sec:search} one would need all graphs with at most five nonpositive eigenvalues,
+nonpositive eigenvalues. By the computer proof that Lee \cite{Lee} has since reported there is none, and $\NPO(7)=29$. For the method of
+Section~\ref{sec:search} one would need all graphs with at most five nonpositive eigenvalues,
 up to $21$ vertices. There are far more of them than in Table~\ref{tab:lists}, namely $199840$ graphs with $9$ and $4523017$ with $10$
 vertices.
 
-By \cite{EKPS} there is a number $k$ with $\NPO(k)>k(k+1)/2+1$. We do not know the smallest one. The companion paper \cite{I} has the
+By \cite{EKPS} there is a number $k$ with $\NPO(k)>k(k+1)/2+1$. When the first version was written, we did not know the smallest one. Lee
+\cite{Lee} has since found a graph with $37$ vertices, $30$ positive and $7$ negative eigenvalues, which we have checked with exact
+arithmetic. So $\NPO(8)\ge38$, and the smallest such $k$ is $8$ if $\NPO(7)=29$, and $7$ otherwise. The companion paper \cite{I} has the
 upper bound $2^{O(\sqrt k\log k)}$, all earlier ones are exponential in $k$. Whether there is a polynomial bound is an open problem \cite{AEKPT,EKPS}.
 
 The largest graphs with one, two, three, four and five nonpositive eigenvalues have $2$, $5$, $9$, $15$ and $21$ vertices, and up to
@@ -583,10 +592,15 @@ E. V. Haynsworth, Determination of the inertia of a partitioned Hermitian matrix
 
 \bibitem{I}
 D. Ireland, Graphs with few negative eigenvalues, companion paper, preprint, December 2026.
+\href{https://hexagonmath.org/2612.07602}{hexagon:2612.07602}.
 
 \bibitem{Ka}
 R. Kapoor, Graphs with 4 negative eigenvalues have at most 11 positive ones, issue 7 of the GitHub repository RajveerKapoor/math, 25
 November 2026. \url{https://github.com/RajveerKapoor/math/issues/7}.
+
+\bibitem{Lee}
+S. Lee, Nonpositive eigenvalues of graphs, notes and programs, 29 December 2026.
+\href{https://github.com/TheNitromeFan/npo}{github.com/TheNitromeFan/npo}.
 
 \bibitem{MP}
 B. D. McKay and A. Piperno, Practical graph isomorphism, II, \emph{J. Symbolic Comput.} \textbf{60} (2014), 94-112.
